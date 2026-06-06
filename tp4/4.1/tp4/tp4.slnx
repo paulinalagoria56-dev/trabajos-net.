@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../../4.4/tp4.4/tp4.4.csproj" Id="d3445044-3161-4ea6-ac76-749c1aa7ba25" />
+  <Project Path="../../4.5/tp4.5/tp4.5.csproj" Id="e4ba59f1-75e1-4264-8dfd-38b3bd738319" />
+  <Project Path="../../4.6/tp4.6/tp4.6.csproj" Id="77619c2c-7316-4611-ba78-ff7fea346266" />
+  <Project Path="../4.3/tp4.3.csproj" />
+  <Project Path="../tp4.2/tp4.2.csproj" />
+  <Project Path="tp4.csproj" />
+</Solution>

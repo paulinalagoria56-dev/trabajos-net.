@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="../../tp2/ConsoleApp1/tp2.csproj" />
+  <Project Path="../../tp3/tp3/tp3.csproj" />
+  <Project Path="../../tp4/tp4/tp4.csproj" />
+  <Project Path="../../tp5/tp5/tp5.csproj" />
+  <Project Path="../../tp6/tp6/tp6.csproj" />
+  <Project Path="../../tp7/tp7/tp7.csproj" Id="2d840297-3a7d-4296-9148-992e26f5352b" />
+  <Project Path="tp1.csproj" />
+</Solution>

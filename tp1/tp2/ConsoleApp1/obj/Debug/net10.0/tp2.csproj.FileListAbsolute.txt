@@ -1,0 +1,14 @@
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\bin\Debug\net10.0\tp2.exe
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\bin\Debug\net10.0\tp2.deps.json
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\bin\Debug\net10.0\tp2.runtimeconfig.json
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\bin\Debug\net10.0\tp2.dll
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\bin\Debug\net10.0\tp2.pdb
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\tp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\tp2.AssemblyInfoInputs.cache
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\tp2.AssemblyInfo.cs
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\tp2.csproj.CoreCompileInputs.cache
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\tp2.dll
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\refint\tp2.dll
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\tp2.pdb
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\tp2.genruntimeconfig.cache
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp2\ConsoleApp1\obj\Debug\net10.0\ref\tp2.dll

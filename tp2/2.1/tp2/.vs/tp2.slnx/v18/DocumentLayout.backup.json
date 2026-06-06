@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.1\\tp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3192070-A216-4982-AEED-24D933A67F81}|..\\..\\2.5\\tp2.5\\tp2.5.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp2\\2.5\\tp2.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{921C39FF-ECA4-4964-8D88-A9487CF9F5A1}|..\\..\\2.4\\2.4\\2.4.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp2\\2.4\\2.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD6E6E0-21D8-4481-B99E-000C5C97C00D}|..\\..\\2.3\\tp2.3\\tp2.3.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp2\\2.3\\tp2.3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365D3B8F-5396-482C-AB71-51FA8BCB6891}|..\\..\\2.2\\tp2.2\\tp2.2.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp2\\2.2\\tp2.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{523D8E0E-01EA-4345-910C-98A22D80636F}|tp2.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp2\\2.1\\tp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{523D8E0E-01EA-4345-910C-98A22D80636F}|tp2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.5\\tp2.5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\2.5\\tp2.5\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.5\\tp2.5\\Program.cs",
+              "RelativeToolTip": "..\\..\\2.5\\tp2.5\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwDQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T19:19:31.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.4\\2.4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\2.4\\2.4\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.4\\2.4\\Program.cs",
+              "RelativeToolTip": "..\\..\\2.4\\2.4\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T19:09:32.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.3\\tp2.3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\2.3\\tp2.3\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.3\\tp2.3\\Program.cs",
+              "RelativeToolTip": "..\\..\\2.3\\tp2.3\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAE8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T18:59:47.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.2\\tp2.2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\2.2\\tp2.2\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.2\\tp2.2\\Program.cs",
+              "RelativeToolTip": "..\\..\\2.2\\tp2.2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T18:52:45.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.1\\tp2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp2\\2.1\\tp2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T18:24:48.93Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

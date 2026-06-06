@@ -1,0 +1,14 @@
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\tp4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\tp4.AssemblyInfoInputs.cache
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\tp4.AssemblyInfo.cs
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\tp4.csproj.CoreCompileInputs.cache
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\bin\Debug\net10.0\tp4.exe
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\bin\Debug\net10.0\tp4.deps.json
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\bin\Debug\net10.0\tp4.runtimeconfig.json
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\bin\Debug\net10.0\tp4.dll
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\bin\Debug\net10.0\tp4.pdb
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\tp4.dll
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\refint\tp4.dll
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\tp4.pdb
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\tp4.genruntimeconfig.cache
+C:\Users\Sol y Vero\Desktop\Trabajos practicos\trabajos practicos\tp4\tp4\obj\Debug\net10.0\ref\tp4.dll

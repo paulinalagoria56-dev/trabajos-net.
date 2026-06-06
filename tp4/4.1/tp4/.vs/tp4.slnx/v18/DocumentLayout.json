@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.1\\tp4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77619C2C-7316-4611-BA78-FF7FEA346266}|..\\..\\4.6\\tp4.6\\tp4.6.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp4\\4.6\\tp4.6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4BA59F1-75E1-4264-8DFD-38B3BD738319}|..\\..\\4.5\\tp4.5\\tp4.5.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp4\\4.5\\tp4.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{791D784D-0BFA-F086-C1A5-60DC4AB8F39C}|..\\4.3\\tp4.3.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp4\\4.1\\4.3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E127DC7B-B857-DBED-6210-8A020A66FFFE}|..\\tp4.2\\tp4.2.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp4\\4.1\\tp4.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE06810-C97C-A11A-1587-8E0E44E5873B}|tp4.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp4\\4.1\\tp4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE06810-C97C-A11A-1587-8E0E44E5873B}|tp4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3445044-3161-4EA6-AC76-749C1AA7BA25}|..\\..\\4.4\\tp4.4\\tp4.4.csproj|c:\\users\\sol y vero\\desktop\\trabajos practicos\\tp4\\4.4\\tp4.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.6\\tp4.6\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\4.6\\tp4.6\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.6\\tp4.6\\Program.cs",
+              "RelativeToolTip": "..\\..\\4.6\\tp4.6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T05:04:48.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.5\\tp4.5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\4.5\\tp4.5\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.5\\tp4.5\\Program.cs",
+              "RelativeToolTip": "..\\..\\4.5\\tp4.5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T04:56:38.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.4\\tp4.4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\4.4\\tp4.4\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.4\\tp4.4\\Program.cs",
+              "RelativeToolTip": "..\\..\\4.4\\tp4.4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T04:24:39.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.1\\4.3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\4.3\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.1\\4.3\\Program.cs",
+              "RelativeToolTip": "..\\4.3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T00:05:09.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.1\\tp4.2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\tp4.2\\Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.1\\tp4.2\\Program.cs",
+              "RelativeToolTip": "..\\tp4.2\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T23:41:31.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.1\\tp4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Sol y Vero\\Desktop\\Trabajos practicos\\tp4\\4.1\\tp4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA7wBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T23:30:10.287Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

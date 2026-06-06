@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../../5.2/tp5.2/tp5.2.csproj" />
+  <Project Path="../../5.3/tp5.3/tp5.3.csproj" />
+  <Project Path="../../5.4/tp5.4/tp5.4.csproj" />
+  <Project Path="../../5.5/tp5.5/tp5.5.csproj" />
+  <Project Path="../../5.6/tp5.6/tp5.6.csproj" />
+  <Project Path="tp5.1.csproj" />
+</Solution>
